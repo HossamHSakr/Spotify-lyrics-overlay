@@ -1,0 +1,8 @@
+spotify-overlay/
+├── main.js
+├── preload.js
+├── renderer.js
+├── index.html
+├── style.css
+├── lyrics.js
+├── package.json
